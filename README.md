@@ -1,5 +1,7 @@
 # @ai-ecoverse/gpu-ask.js
 
+![A tangle of coloured string goes into a funnel and comes out as three neat bows](https://raw.githubusercontent.com/ai-ecoverse/gpu-ask.js/main/docs/hero.webp)
+
 Agent questions in the browser. Prose in, structured ask-tool choices out — on-device, nothing sent anywhere.
 
 A ~570k-parameter token tagger (gpu-time lineage) marks the question and options; a deterministic compiler builds an ask-tool payload your UI can render. Emissions run as ONNX; features, CRF, and compile stay in TypeScript. The two-member ensemble is about **10 MB** and ships inside the npm package.
